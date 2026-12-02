@@ -14,7 +14,7 @@ development, and data-driven tools.
 
 ## 🚀 Featured Projects
 
-### 1. RISE Stock Allocation
+### 1. Stock Allocation
 
 A Windows desktop application that helps automate stock allocation
 workflows using Excel data and ERP browser automation.
